@@ -1,0 +1,98 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+  "http://www.w3.org/TR/html4/loose.dtd">
+<html lang="ca">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Estils de text en HTML</title>
+  <style type="text/css">
+    table.estils { border-collapse: collapse; width: 100%; }
+    table.estils th, table.estils td { border: 1px solid #888; padding: 6px 10px; text-align: left; vertical-align: top; }
+    table.estils th { background-color: #dbe7f5; }
+    td.etiqueta { width: 220px; }
+  </style>
+</head>
+<body>
+  <h1>Estils de text: «Això és una web»</h1>
+
+  <!-- Això és un comentari: no es veu a la pàgina -->
+
+  <h2>1. Capçaleres</h2>
+  <table class="estils">
+    <tr><th>Etiqueta</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;h1&gt;</code></td><td><h1>Això és una web</h1></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h2&gt;</code></td><td><h2>Això és una web</h2></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h3&gt;</code></td><td><h3>Això és una web</h3></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h4&gt;</code></td><td><h4>Això és una web</h4></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h5&gt;</code></td><td><h5>Això és una web</h5></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h6&gt;</code></td><td><h6>Això és una web</h6></td></tr>
+    <tr><td class="etiqueta"><code>&lt;h7&gt; a &lt;h9&gt;</code> (no existeixen)</td>
+        <td><h7>Això és una web</h7><br><h8>Això és una web</h8><br><h9>Això és una web</h9></td></tr>
+  </table>
+
+  <h2>2. Paràgrafs, salts i línies</h2>
+  <table class="estils">
+    <tr><th>Etiqueta</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;p&gt;</code></td><td><p>Això és una web</p></td></tr>
+    <tr><td class="etiqueta"><code>&lt;br&gt;</code></td><td>Això és<br>una web</td></tr>
+    <tr><td class="etiqueta"><code>&lt;hr&gt;</code></td><td>Això és una web<hr>Això és una web</td></tr>
+    <tr><td class="etiqueta"><code>&lt;!-- comentari --&gt;</code></td><td>Això és una web <!-- comentat, no es veu --></td></tr>
+    <tr><td class="etiqueta"><code>&lt;pre&gt;</code></td><td><pre>Això   és
+una     web</pre></td></tr>
+    <tr><td class="etiqueta"><code>&lt;center&gt;</code></td><td><center>Això és una web</center></td></tr>
+    <tr><td class="etiqueta"><code>&lt;p align="right"&gt;</code></td><td><p align="right">Això és una web</p></td></tr>
+  </table>
+
+  <h2>3. Estils de font</h2>
+  <table class="estils">
+    <tr><th>Etiqueta</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;b&gt;</code></td><td><b>Això és una web</b></td></tr>
+    <tr><td class="etiqueta"><code>&lt;strong&gt;</code></td><td><strong>Això és una web</strong></td></tr>
+    <tr><td class="etiqueta"><code>&lt;i&gt;</code></td><td><i>Això és una web</i></td></tr>
+    <tr><td class="etiqueta"><code>&lt;em&gt;</code></td><td><em>Això és una web</em></td></tr>
+    <tr><td class="etiqueta"><code>&lt;big&gt;</code></td><td><big>Això és una web</big></td></tr>
+    <tr><td class="etiqueta"><code>&lt;small&gt;</code></td><td><small>Això és una web</small></td></tr>
+    <tr><td class="etiqueta"><code>&lt;sub&gt;</code></td><td>Això és una <sub>web</sub></td></tr>
+    <tr><td class="etiqueta"><code>&lt;sup&gt;</code></td><td>Això és una <sup>web</sup></td></tr>
+    <tr><td class="etiqueta"><code>&lt;ins&gt;</code></td><td><ins>Això és una web</ins></td></tr>
+    <tr><td class="etiqueta"><code>&lt;del&gt;</code></td><td><del>Això és una web</del></td></tr>
+    <tr><td class="etiqueta"><code>&lt;s&gt;</code></td><td><s>Això és una web</s></td></tr>
+    <tr><td class="etiqueta"><code>&lt;strike&gt;</code></td><td><strike>Això és una web</strike></td></tr>
+    <tr><td class="etiqueta"><code>&lt;u&gt;</code></td><td><u>Això és una web</u></td></tr>
+  </table>
+
+  <h2>4. Etiquetes de codi i ordinador</h2>
+  <table class="estils">
+    <tr><th>Etiqueta</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;code&gt;</code></td><td><code>Això és una web</code></td></tr>
+    <tr><td class="etiqueta"><code>&lt;kbd&gt;</code></td><td><kbd>Això és una web</kbd></td></tr>
+    <tr><td class="etiqueta"><code>&lt;samp&gt;</code></td><td><samp>Això és una web</samp></td></tr>
+    <tr><td class="etiqueta"><code>&lt;tt&gt;</code></td><td><tt>Això és una web</tt></td></tr>
+    <tr><td class="etiqueta"><code>&lt;var&gt;</code></td><td><var>Això és una web</var></td></tr>
+  </table>
+
+  <h2>5. Citacions, abreviatures i adreces</h2>
+  <table class="estils">
+    <tr><th>Etiqueta</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;abbr&gt;</code></td><td><abbr title="Això és una web">Això és una web</abbr></td></tr>
+    <tr><td class="etiqueta"><code>&lt;acronym&gt;</code></td><td><acronym title="Això és una web">Això és una web</acronym></td></tr>
+    <tr><td class="etiqueta"><code>&lt;address&gt;</code></td><td><address>Això és una web</address></td></tr>
+    <tr><td class="etiqueta"><code>&lt;bdo dir="rtl"&gt;</code></td><td><bdo dir="rtl">Això és una web</bdo></td></tr>
+    <tr><td class="etiqueta"><code>&lt;blockquote&gt;</code></td><td><blockquote>Això és una web</blockquote></td></tr>
+    <tr><td class="etiqueta"><code>&lt;q&gt;</code></td><td><q>Això és una web</q></td></tr>
+    <tr><td class="etiqueta"><code>&lt;cite&gt;</code></td><td><cite>Això és una web</cite></td></tr>
+    <tr><td class="etiqueta"><code>&lt;dfn&gt;</code></td><td><dfn>Això és una web</dfn></td></tr>
+  </table>
+
+  <h2>6. Font, color i atributs</h2>
+  <table class="estils">
+    <tr><th>Etiqueta / atribut</th><th>Resultat</th></tr>
+    <tr><td class="etiqueta"><code>&lt;font color="red" size="5" face="Arial"&gt;</code></td><td><font color="red" size="5" face="Arial">Això és una web</font></td></tr>
+    <tr><td class="etiqueta"><code>&lt;basefont&gt;</code> (obsolet)</td><td><basefont color="blue" size="5">Això és una web</td></tr>
+    <tr><td class="etiqueta"><code>bgcolor="yellow"</code></td><td bgcolor="yellow">Això és una web</td></tr>
+    <tr><td class="etiqueta"><code>align="center"</code></td><td align="center">Això és una web</td></tr>
+    <tr><td class="etiqueta"><code>style="background-color:red; text-align:center;"</code></td><td><h2 style="background-color:red; text-align:center;">Això és una web</h2></td></tr>
+    <tr><td class="etiqueta"><code>style="background-color:green;"</code></td><td><p style="background-color:green;">Això és una web</p></td></tr>
+    <tr><td class="etiqueta"><code>style="font-family:arial; color:red; font-size:20px;"</code></td><td><p style="font-family:arial; color:red; font-size:20px;">Això és una web</p></td></tr>
+  </table>
+</body>
+</html> 
